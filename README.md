@@ -40,7 +40,6 @@ Selisih train−val adalah selisih mAP50-95 antara 500 citra latih dan data vali
 - Setelah ditambah random crop, multiskala, dan label smoothing (H), selisih train−val turun menjadi 0,071 dan mAP validasi menjadi yang tertinggi.
 - Kesalahan utama model H adalah objek yang terlewat (271 dari 1.484 objek uji), bukan salah kelas (30 objek).
 
-![Loss Eksperimen G dan H](gambar/loss_G_vs_H.png)
 
 <details>
 <summary>Confusion matrix dan contoh deteksi model H</summary>
